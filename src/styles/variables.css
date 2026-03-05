@@ -1,0 +1,10 @@
+:root{
+    --background-gradient: linear-gradient(90deg,rgba(47, 47, 47, 1) 0%, rgba(36, 36, 36, 1) 100%);
+    --background-support: #2F2F2F;
+    --nav-background: #242424;
+    --nav-border: solid 1px #414141;
+
+    --error: #DE3939;
+    --warning: #CC892D;
+    --success: #63C35A;
+}
