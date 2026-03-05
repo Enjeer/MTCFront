@@ -49,8 +49,8 @@ const AppRouter = () => {
             }
             >
             <Route index element={<DashboardPage />} />
-            <Route path="host" element={<ProjectPage />}></Route>
-            <Route path="hosts/:add" element={<PlanPage />} />
+            <Route path="projects" element={<ProjectPage />}></Route>
+            <Route path="account" element={<ProjectPage />}></Route>
             </Route>
 
             <Route path="*" element={<Navigate to="/" replace />} />

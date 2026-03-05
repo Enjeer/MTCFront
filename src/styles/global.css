@@ -1,5 +1,7 @@
 @import '@/pages/AuthPage.css';
-/* @import '@/pages/ProjectsPage.css'; */
+@import '@/pages/ProjectPage.css';
+@import '@/styles/components/projectViews/ProjectOverview.css';
+@import '@/styles/components/projectViews/ProjectDashboard.css';
 @import '@/styles/variables.css';
 @import '@/styles/fonts.css';
 
@@ -17,10 +19,41 @@ body{
     margin: 0;
 }
 
+h2{
+    margin: 0;
+    padding: 0;
+}
+
+p{
+    margin: 0;
+    padding: 0;
+}
+
+ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+li{
+    margin: 0;
+    padding: 0;
+}
+
+*::-webkit-scrollbar{
+    width: 0;
+    display: none;
+}
+
 /* styles */
 
 body{
-    background: var(--background-gradient);
+    background: var(--background);
+}
+
+h2{
+    font-family: 'MTS Sans';
+    font-weight: bold;
 }
 
 div#root{
@@ -44,11 +77,13 @@ aside{
 
 .app-header{
     display: flex;
-    font-family: 'JetBrainsMono';
+    font-family: 'Inter';
+    font-weight: 400;
 }
 
-.app-header nav{
+.app-header .header__nav{
     width: 100%;
+    height: 80px;
     display: flex;
     justify-content: space-between;
 
@@ -56,10 +91,12 @@ aside{
     box-sizing: border-box;
 
     background-color: var(--nav-background);
-    border-bottom: var(--nav-border);
+    border-bottom: var(--border);
+
+    position: fixed;
 }
 
-.app-header .app-header__navigation{
+.app-header .app__navigation{
     padding: 0;
     margin: 0;
     display: flex;
@@ -67,20 +104,21 @@ aside{
     gap: 10px;
 }
 
-.app-header .app-header__navigation a{
+.app-header .app__navigation a{
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #292929;
     padding: 5px 20px;
-    color: white;
+    color: var(--nav-inactive);
     text-decoration: none;
     border-radius: 10px;
 
-    font-size: 15px;
+    font-size: 14px;
 }
-.app-header .app-header__navigation a:hover{
-    background-color: #383838;
+.app-header .app__navigation a.active-link{
+    color: black;
+    font-weight: 600;
+    text-decoration: underline;
 }
 
 .app-header button{
@@ -90,15 +128,15 @@ aside{
     gap: 10px;
     align-items: center;
 
-    padding: 5px 5px;
-    background: none;
-    border: solid 2px var(--error);
+    padding: 10px 25px;
+    background: var(--accent);
+    border: none;
 
-    font-family: 'JetBrainsMono';
+    font-family: 'Inter';
     font-size: 15px;
-    font-weight: 600;
-    color: var(--error);
-    border-radius: 10px;
+    font-weight: bold;
+    color: white;
+    border-radius: 35px;
     transition: all .2s ease;
     
     position: relative;
@@ -107,9 +145,6 @@ aside{
 
 .app-header button span{
     display: inline-block;
-    position: absolute;
-    opacity: 0;
-    transform: translateX(-10px);
     white-space: nowrap;
 }
 
@@ -118,13 +153,7 @@ aside{
 }
 
 .app-header button:hover{
-    padding: 5px 15px;
-}
-
-.app-header button:hover span{
-    opacity: 1;
-    transform: translateX(0);
-    position: relative;
+    padding: 10px 30px;
 }
 
 .app-header button:active{
@@ -132,5 +161,6 @@ aside{
 }
 
 main{
+    padding-top: 80px;
     flex: 1 0 auto;
 }

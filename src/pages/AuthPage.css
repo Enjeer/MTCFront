@@ -6,8 +6,8 @@
     flex-direction: column;
     margin: auto;
 
-    color: white;
-    font-family: 'JetBrainsMono';
+    color: black;
+    font-family: 'MTS Sans';
 }
 
 .auth__naming{
@@ -24,7 +24,7 @@
     align-items: center;
     gap: 19px;
 
-    background-color: #242424;
+    background-color: white;
 
     padding: 25px 35px;
 
@@ -61,7 +61,7 @@
 }
 
 .form__input::placeholder{
-    font-family: 'JetBrainsMono';
+    font-family: 'Inter';
     opacity: 65%;
 }
 
@@ -78,7 +78,7 @@
 }
 
 .form__buttons-container button{
-    font-family: 'JetBrainsMono';
+    font-family: 'MTS Sans';
     font-size: 20px;
     font-weight: 300;
     padding: 14px 30px;

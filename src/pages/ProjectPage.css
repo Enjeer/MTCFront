@@ -1,0 +1,65 @@
+.projectsPage__container{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-flow: row;
+
+    gap: 0px;
+}
+
+.projects__pagination-container{
+    width: 25%;
+    border-right: var(--border);
+    padding-left: 69px;
+    padding-top: 35px;
+    padding-right: 35px;
+    box-sizing: border-box;
+}
+
+.projects__pagination-container label{
+    font-family: MTS Sans;
+    font-weight: bold;
+
+    padding-left: 14px;
+}
+
+.pagination__list{
+    display: flex;
+    flex-flow: column;
+    gap: 9px;
+    margin-top: 12px;
+}
+
+.pagination__list button{
+    background: none;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: start;
+    gap: 9px;
+    font-size: 15px;
+
+    padding: 8px 0 8px 13px;
+}
+
+.pagination__list button img{
+    width: 18px;
+    height: 18px;
+}
+
+.pagination__list button.active{
+    background-color: #27272A;
+    color: white;
+}
+
+.pagination__list button.active img{
+    filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%) hue-rotate(108deg) brightness(104%) contrast(104%);
+}
+
+.project__view{
+    width: 75%;
+    padding-left: 100px;
+    padding-top: 35px;
+}

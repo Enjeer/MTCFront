@@ -1,3 +1,20 @@
+type Transaction = {
+    id: string
+    name: string
+    amount: number
+    date: string
+}
+
+type Downtime = {
+    down: string
+    restored: string
+}
+
+type ResourcePoint = {
+    time: string
+    load: number
+}
+
 type Project = {
     projectInfo: {
         name: string
@@ -9,28 +26,39 @@ type Project = {
             monthly: number
         }
     }
+
     projectFinance: {
         totalSpent: number
-        transactions: [{name: string, amount: number, id: string}]
+        transactions: Transaction[]
     }
-    virtualMachie: {
+
+    virtualMachine: {
         os: string
         state: string
         cpu: number
         memory: number
         ram: number
     }
+
     users: {
         timestamp: string
         users: number
         active: number
         inactive: number
         total: number
-    }
-    downTime: [{down: string, restored: string}]
+    }[]
+
+    downTime: Downtime[]
+
     resourceUsage: {
-        cpu: [{time: string, load: number}]
-        memory: [{time: string, load: number}]
-        ram: [{time: string, load: number}]
+        cpu: ResourcePoint[]
+        memory: ResourcePoint[]
+        ram: ResourcePoint[]
     }
+}
+
+interface ResourceUsageChartProps {
+    cpu: ResourcePoint[]
+    memory: ResourcePoint[]
+    ram: ResourcePoint[]
 }

@@ -1,0 +1,229 @@
+.overview__container{
+    width: 950px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    gap: 21px;
+}
+
+.overview__container > section{
+    background-color: white;
+    padding: 24px 28px;
+    box-sizing: border-box;
+
+    border-radius: var(--border-radius-sections);
+    font-family: 'Inter';
+    font-size: 12px;
+}
+
+.overview__container button{
+    padding: 9px 14px;
+    border: none;
+    outline: none;
+    border-radius: 60px;
+    font-size: 12px;
+}
+
+.overview__container button.btn_primary{
+    background-color: #1F2937;
+    color: white;
+}
+
+
+.overview__container button.btn_secondary{
+    background-color: #EBEDF4;
+    color: #374151;
+}
+
+
+.overview__container section:nth-of-type(1) { grid-area: 1 / 1 / 2 / 5; }
+.overview__container section:nth-of-type(2) { grid-area: 1 / 5 / 2 / 7; }
+.overview__container section:nth-of-type(3) { grid-area: 2 / 1 / 3 / 3; }
+.overview__container section:nth-of-type(4) { grid-area: 2 / 3 / 3 / 7; }
+.overview__container section:nth-of-type(5) { grid-area: 3 / 1 / 4 / 4; }
+.overview__container section:nth-of-type(6) { grid-area: 3 / 4 / 4 / 7; }
+
+.overview__project{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.overview__project-details{
+    display: flex;
+    flex-flow: column;
+    gap: 7px;
+}
+
+.project__name{
+    font-size: 21px;
+}
+
+.project__description{
+    width: 90%;
+}
+
+.project__time{
+    color: #4A5565;
+}
+
+.project__plan{
+    display: flex;
+    flex-flow: column;
+    gap: 7px;
+}
+
+.plan__header{
+    color: #4A5565;
+}
+
+.plan__type{
+    font-family: 'Inter';
+    font-size: 26px;
+}
+
+.plan__details{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.plan__billing{
+    display: flex;
+    flex-flow: column;
+    color: #4A5565;
+}
+
+.finance__spendings{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.finance__spendings h2{
+    font-size: 31px;
+}
+
+.finance__spendings p{
+    margin-top: 12px;
+    color: #4A5565;
+}
+
+.finance__transactions{
+    width: 100%;
+    display: flex;
+    flex-flow: column;
+    gap: 12px;
+}
+
+.transactions__button-window{
+    background: none;
+    padding: 0 !important;
+    margin: 0;
+}
+
+.finance__transactions > span{
+    color: #364153;
+}
+
+.transactions__list{
+    width: 100%;
+    display: flex;
+    flex-flow: column;
+    gap: 14px;
+    padding-left: 0;
+    margin: 0;
+}
+
+.list__transaction{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+    padding-bottom: 6px !important; 
+    border-bottom: solid 1px #F3F4F6;
+}
+
+.list__transaction img{
+    width: 14px;
+    height: 14px;
+    padding: 9px;
+    background-color: #EBEDF4;
+    border-radius: 9px;
+}
+
+.transaction__details{
+    width: 100%;
+    display: flex;
+    flex-flow: column;
+    align-items: start;
+}
+
+.transaction__info{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.transaction__goal{
+    font-weight: 600;
+}
+
+.transaction__amount{
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.transaction__date{
+    font-size: 11px;
+    color: #6A7282;
+}
+
+.vm__details{
+    width: 100%;
+    display: flex;
+    flex-flow: column;
+    align-items: start;
+    gap: 7px;
+}
+
+.vm__state{
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.vm__buttons{
+    margin-top: 5px;
+    width: 100%;
+    display: flex;
+}
+
+.buttons__manage{
+    justify-self: right;
+    margin-left: auto;
+    margin-right: 0;
+}
+
+.overview__element{
+    display: flex;
+    flex-flow: column;
+    justify-content: space-between;
+}
+
+.overview__element-header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.overview__element-header img{
+    width: 20px;
+    height: 20px;
+    filter: brightness(0) saturate(100%) invert(73%) sepia(7%) saturate(467%) hue-rotate(179deg) brightness(90%) contrast(85%);
+}
